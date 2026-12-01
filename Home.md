@@ -26,6 +26,7 @@ Start here. Sources were pulled from public pages on 2026-12-01; every source no
 - [[Timeline]] — dated history 2018 → 2026
 - [[Open questions]] — conflicts between sources and things to verify
 - [[Notes index]] — all people (18) and organization (22) notes
+- [[Startups index]] — gener8tor gBETA Charlotte and gBETA Charlotte Health startups (19), in `Notes/Startups/`
 
 ## Sources
 
