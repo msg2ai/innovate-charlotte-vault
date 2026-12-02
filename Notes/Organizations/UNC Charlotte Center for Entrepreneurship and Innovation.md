@@ -3,6 +3,9 @@ title: "UNC Charlotte Center for Entrepreneurship and Innovation"
 aliases: ["UNCC CEI", "CEI", "Ventureprise", "UNC Charlotte", "CO-LAB"]
 tags: ["innovate-charlotte", "organization", "university"]
 created: "2026-12-01"
+description: "UNC Charlotte's entrepreneurship center, formerly Ventureprise."
+about: "The Center for Entrepreneurship & Innovation (CEI) at UNC Charlotte, formerly Ventureprise, runs programs for students and the community. UNC Charlotte is an R1 research university."
+industry: "University"
 ---
 
 # UNC Charlotte / Center for Entrepreneurship & Innovation (CEI)

@@ -15,7 +15,7 @@ retrieved: "2026-11-15"
 
 # Msg2AI
 
-We are an AI Powered Text Messgaging solution focused on bringing answers to questions based on a knowledge base. We initially focus on the event industry and hospitality (boutique hotels and vacation rentals) , but our application has a wide variety of use cases it can bring answers quickly and conveniently
+We are an AI Powered Text Messaging solution focused on bringing answers to questions based on a knowledge base. We initially focus on the event industry and hospitality (boutique hotels and vacation rentals) , but our application has a wide variety of use cases it can bring answers quickly and conveniently
 
 **Program:** [[gener8tor]] gBETA Charlotte, Spring 2025. **Based in:** Charlotte, NC.
 

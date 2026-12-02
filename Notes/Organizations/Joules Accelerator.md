@@ -3,6 +3,10 @@ title: "Joules Accelerator"
 aliases: ["Joules"]
 tags: ["innovate-charlotte", "organization", "accelerator", "climate"]
 created: "2026-12-01"
+description: "Nonprofit accelerator for early-stage climate tech startups."
+about: "Joules Accelerator is a nonprofit that supports early-stage climate tech startups in the Southeast and beyond, with warm connections and revenue-generating pilots. It looks for climate-facing technologies, especially decarbonization and electrification, with demonstrated traction."
+industry: "Accelerator"
+website: "https://www.joulesaccelerator.com"
 ---
 
 # Joules Accelerator

@@ -3,6 +3,10 @@ title: "The Charlotte Fund"
 aliases: ["Charlotte Fund"]
 tags: ["innovate-charlotte", "organization", "investor", "vc"]
 created: "2026-12-01"
+description: "Charlotte venture fund for pre-seed and seed technology deals."
+about: "The Charlotte Fund, formed in 2022, invests in pre-seed and later-stage technology companies and is one of Charlotte's most active venture investors. It funds Seed the South's Big Pitch with two $50,000 investments."
+industry: "Investor"
+website: "https://charlottefund.com"
 ---
 
 # The Charlotte Fund

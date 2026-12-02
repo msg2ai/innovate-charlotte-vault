@@ -3,6 +3,10 @@ title: "NC IDEA"
 aliases: ["NC IDEA Foundation", "NCIdea"]
 tags: ["innovate-charlotte", "organization", "funder", "grants"]
 created: "2026-12-01"
+description: "North Carolina grant-maker for startups."
+about: "NC IDEA offers $50,000 SEED grants for North Carolina startups with growth potential and $10,000 MICRO grants for very early-stage companies. A grant from the NC IDEA Foundation makes Innovate Charlotte's Customer Discovery Labs possible, and the labs prepare founders for these grants."
+industry: "Funder"
+website: "https://ncidea.org"
 ---
 
 # NC IDEA

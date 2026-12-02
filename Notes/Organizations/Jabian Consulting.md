@@ -3,6 +3,9 @@ title: "Jabian Consulting"
 aliases: ["Jabian", "Project Amplify"]
 tags: ["innovate-charlotte", "organization", "funder", "sponsor"]
 created: "2026-12-01"
+description: "Consulting firm whose Project Amplify backs minority and women founders."
+about: "Jabian Consulting's Project Amplify focuses on minority and women entrepreneurs. In 2021 it funded Innovate Charlotte's first CO.STARTERS cohort and the Ignite Grant, $5,000 each for four underrepresented founders."
+industry: "Funder"
 ---
 
 # Jabian Consulting (Project Amplify)

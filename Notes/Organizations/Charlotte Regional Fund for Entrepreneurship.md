@@ -3,6 +3,9 @@ title: "Charlotte Regional Fund for Entrepreneurship"
 aliases: ["CRFE"]
 tags: ["innovate-charlotte", "organization", "origin"]
 created: "2026-12-01"
+description: "The fund Innovate Charlotte was born out of in 2018."
+about: "Innovate Charlotte was founded in 2018 as a grant-funded initiative of the Charlotte Regional Fund for Entrepreneurship (CRFE), and has since grown into a community-driven nonprofit."
+industry: "Funder"
 ---
 
 # Charlotte Regional Fund for Entrepreneurship (CRFE)

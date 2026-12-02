@@ -3,6 +3,9 @@ title: "Charlotte Inno"
 aliases: ["StartCharlotte", "Start Charlotte"]
 tags: ["innovate-charlotte", "organization", "media"]
 created: "2026-12-01"
+description: "Charlotte startup news outlet, formerly StartCharlotte."
+about: "Charlotte Inno covers Charlotte's startup community. It launched in July 2019, when StartCharlotte's team joined American Inno. Its Inno on Fire Awards were one of the events Charlotte Innovation Week grew out of."
+industry: "Media"
 ---
 
 # Charlotte Inno (formerly StartCharlotte)

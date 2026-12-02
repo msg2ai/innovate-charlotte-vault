@@ -1,7 +1,11 @@
 ---
-title: "Venture135 (organization)"
+title: "Venture135"
 tags: ["innovate-charlotte", "organization"]
 created: "2026-12-01"
+description: "Runs the Founder Friday workshops."
+about: "Venture135 runs Founder Friday workshops, a recurring series on the Innovate Charlotte community calendar."
+industry: "Community"
+website: "https://www.venture135.com"
 ---
 
 # Venture135

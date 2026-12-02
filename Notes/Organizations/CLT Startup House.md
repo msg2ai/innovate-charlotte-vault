@@ -2,6 +2,10 @@
 title: "CLT Startup House"
 tags: ["innovate-charlotte", "organization", "community", "venue"]
 created: "2026-12-01"
+description: "Charlotte startup community space with events and a newsletter."
+about: "CLT Startup House is a community space for Charlotte startups at 1717 Cleveland Ave, with events for members and non-members and a newsletter. It hosted Innovate Charlotte's Founder Panel: Build Faster. Learn Smarter. on November 4, 2026."
+industry: "Community"
+location: "1717 Cleveland Ave, Charlotte, NC 28203"
 ---
 
 # CLT Startup House

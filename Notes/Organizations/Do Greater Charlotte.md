@@ -3,6 +3,10 @@ title: "Do Greater Charlotte"
 aliases: ["Do Greater Foundation", "Sparkhouse West", "CRTV Lab @ Shiloh"]
 tags: ["innovate-charlotte", "organization", "venue"]
 created: "2026-12-01"
+description: "Event space at Sparkhouse West and CRTV Lab @ Shiloh."
+about: "Do Greater Charlotte hosts event spaces at 2400 Greenland Ave (Sparkhouse West and CRTV Lab @ Shiloh), a frequent venue for Innovate Charlotte and partner events such as Founder Jam, PitchBreakfast and NC IDEA info sessions."
+industry: "Venue"
+location: "2400 Greenland Ave, Charlotte, NC 28208"
 ---
 
 # Do Greater Charlotte / Do Greater Foundation

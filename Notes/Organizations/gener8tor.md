@@ -3,6 +3,9 @@ title: "gener8tor"
 aliases: ["gBETA Charlotte", "gALPHA Charlotte", "gBETA"]
 tags: ["innovate-charlotte", "organization", "accelerator", "partner"]
 created: "2026-12-01"
+description: "National accelerator running gBETA and gALPHA Charlotte."
+about: "gener8tor is a nationally ranked startup accelerator. Its gBETA program is a free, seven-week pre-accelerator for up to five companies per cohort. Innovate Charlotte lists gBETA Charlotte among its programs and promotes its info sessions and showcases."
+industry: "Accelerator"
 ---
 
 # gener8tor (gBETA / gALPHA Charlotte)
