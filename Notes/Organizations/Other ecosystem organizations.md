@@ -2,6 +2,7 @@
 title: "Other ecosystem organizations"
 tags: ["innovate-charlotte", "organization", "index"]
 created: "2026-12-01"
+bizplug: false
 ---
 
 # Other ecosystem organizations

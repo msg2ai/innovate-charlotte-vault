@@ -3,6 +3,10 @@ title: "RevTech Labs"
 aliases: ["RevTech Labs Capital", "RTL Capital"]
 tags: ["innovate-charlotte", "organization", "accelerator", "investor"]
 created: "2026-12-01"
+description: "Charlotte fintech and insurtech accelerator and investor."
+about: "RevTech Labs runs a 12-week accelerator for post-revenue fintech and insurtech startups, with capital investment of up to $120k and a mentor network. RevTech Labs Capital invests in post-revenue fintech and insurtech startups worldwide, with a US and Canada focus."
+industry: "Accelerator"
+website: "https://www.rtl.capital"
 ---
 
 # RevTech Labs

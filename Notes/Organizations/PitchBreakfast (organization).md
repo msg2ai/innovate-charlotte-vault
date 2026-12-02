@@ -1,8 +1,12 @@
 ---
-title: "PitchBreakfast (organization)"
+title: "PitchBreakfast"
 aliases: ["PitchBreakfast org"]
 tags: ["innovate-charlotte", "organization", "partner", "pitch-event"]
 created: "2026-12-01"
+description: "Monthly Charlotte pitch event for founders."
+about: "At PitchBreakfast, three founders pitch to an investor panel each month, followed by Q&A, feedback and networking, with free breakfast and coffee and a livestream. Nearly 500 startups have pitched since 2013. Innovate Charlotte lists it as a partner event."
+industry: "Pitch event"
+website: "https://pitchbreakfast.com"
 ---
 
 # PitchBreakfast

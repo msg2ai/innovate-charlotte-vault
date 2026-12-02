@@ -3,6 +3,10 @@ title: "LaunchCLT"
 aliases: ["Launch CLT", "LaunchLKN", "LaunchCLT Mentor Program"]
 tags: ["innovate-charlotte", "organization", "partner", "merged"]
 created: "2026-12-01"
+description: "Founder education and mentoring, part of Innovate Charlotte since October 2026."
+about: "LaunchCLT ran CO.STARTERS and the LaunchCLT Mentor Program, which has matched over 275 ventures with teams of volunteer mentors. It has been part of Innovate Charlotte since October 1, 2026."
+industry: "Partner"
+website: "https://launchclt.org"
 ---
 
 # LaunchCLT

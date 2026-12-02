@@ -3,6 +3,10 @@ title: "Hurt Hub at Davidson"
 aliases: ["Hurt Hub@Davidson", "The Hurt Hub", "Jay Hurt Hub for Innovation & Entrepreneurship"]
 tags: ["innovate-charlotte", "organization", "university", "partner"]
 created: "2026-12-01"
+description: "Davidson College's hub for innovation and entrepreneurship."
+about: "The Jay Hurt Hub for Innovation & Entrepreneurship at Davidson College, about 20 minutes north of Charlotte, offers education, co-working, a mentor network, access to startup capital and innovation consulting for Davidson and Greater Charlotte."
+industry: "University"
+location: "210 Delburg St, Davidson, NC 28036"
 ---
 
 # Hurt Hub@Davidson

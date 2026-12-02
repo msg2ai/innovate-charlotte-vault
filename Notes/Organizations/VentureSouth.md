@@ -3,6 +3,10 @@ title: "VentureSouth"
 aliases: ["Venture South", "VentureSouth Charlotte"]
 tags: ["innovate-charlotte", "organization", "investor", "angel-group"]
 created: "2026-12-01"
+description: "Southeast angel group investing at pre-seed and seed."
+about: "VentureSouth is an angel group fostering the success of early-stage ventures in the Southeast, at pre-seed and seed. Innovate Charlotte's Capital Guide names it as an angel example, and VentureSouth Charlotte co-hosted Charlotte Innovation Week 2023."
+industry: "Investor"
+website: "https://venturesouth.vc"
 ---
 
 # VentureSouth

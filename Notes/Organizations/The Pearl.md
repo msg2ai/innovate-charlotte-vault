@@ -3,6 +3,10 @@ title: "The Pearl"
 aliases: ["Pearl District", "The Pearl innovation district"]
 tags: ["innovate-charlotte", "organization", "innovation-district", "health"]
 created: "2026-12-01"
+description: "Charlotte's health innovation district."
+about: "The Pearl is a health innovation district that opened in 2025, with Wake Forest University School of Medicine's Charlotte campus, IRCAD North America, research facilities and space for health tech startups."
+industry: "Innovation district"
+website: "https://www.thepearlclt.com"
 ---
 
 # The Pearl

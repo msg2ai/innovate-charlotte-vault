@@ -3,6 +3,10 @@ title: "Tech Leaders Forum Charlotte"
 aliases: ["TLF", "TLF Charlotte", "Tech Leaders Forum of Charlotte"]
 tags: ["innovate-charlotte", "organization", "community"]
 created: "2026-12-01"
+description: "Quarterly convenings for Charlotte's founders, operators and investors."
+about: "Tech Leaders Forum Charlotte (TLF) holds quarterly invitation-only convenings for founders, operators and investors on the issues shaping Charlotte's tech and startup ecosystem. Members of the Innovate Charlotte Founders Collective are considered for its invitations."
+industry: "Community"
+website: "https://tlf-charlotte.com"
 ---
 
 # Tech Leaders Forum Charlotte (TLF)

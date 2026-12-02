@@ -3,6 +3,10 @@ title: "Seed the South"
 aliases: ["Seed The South", "Seed the South Capital Summit (organization)"]
 tags: ["innovate-charlotte", "organization", "signature-event"]
 created: "2026-12-01"
+description: "Charlotte's annual venture capital summit for the Southeast."
+about: "The Seed the South Capital Summit is an annual two-day summit for founders, funders and support organizations across the Southeast, with The Big Pitch. It is a signature program of Innovate Charlotte, led by its staff and volunteers."
+industry: "Pitch event"
+website: "https://www.seedthesouth.com"
 ---
 
 # Seed the South (Capital Summit)

@@ -3,6 +3,10 @@ title: "Charlotte Angel Fund"
 aliases: ["CAF"]
 tags: ["innovate-charlotte", "organization", "investor", "angel-group"]
 created: "2026-12-01"
+description: "Charlotte angel network, investing from pre-seed to seed."
+about: "Charlotte Angel Fund (CAF) is an angel network founded in 2014 that invests in early-stage companies across the Carolinas. Innovate Charlotte's Capital Guide and Community Guide name it as an example of angel investing in Charlotte, and it co-hosted Charlotte Innovation Week 2023."
+industry: "Investor"
+website: "https://www.cltangelfund.com"
 ---
 
 # Charlotte Angel Fund (CAF)

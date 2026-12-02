@@ -2,6 +2,9 @@
 title: "City of Charlotte"
 tags: ["innovate-charlotte", "organization", "funder", "government"]
 created: "2026-12-01"
+description: "Funder and partner of Innovate Charlotte."
+about: "The City of Charlotte funds gALPHA and gBETA Charlotte through fall 2026 and funded the 2024 Charlotte Startup Ecosystem Report. Innovate Charlotte organizes Charlotte Innovation Week with the city and partners with it on Global Entrepreneurship Week."
+industry: "Funder"
 ---
 
 # City of Charlotte
