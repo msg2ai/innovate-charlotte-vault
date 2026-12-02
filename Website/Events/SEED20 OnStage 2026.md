@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "SEED20 OnStage 2026"
 source: "https://www.innovatecharlotte.org/events/seed20-onstage-2026"
 type: "event"

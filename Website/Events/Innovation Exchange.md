@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "Innovation Exchange"
 source: "https://www.innovatecharlotte.org/events/innovation-exchange"
 type: "event"

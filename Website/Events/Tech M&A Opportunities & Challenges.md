@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "Tech M&A Opportunities & Challenges"
 source: "https://www.innovatecharlotte.org/events/tech-m-a-opportunities-challenges"
 type: "event"

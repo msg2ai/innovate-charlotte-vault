@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "Founders & Funders Happy Hour"
 source: "https://www.innovatecharlotte.org/events/founders-funders-happy-hour-2"
 type: "event"

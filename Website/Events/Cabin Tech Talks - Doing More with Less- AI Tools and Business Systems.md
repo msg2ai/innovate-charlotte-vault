@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "Cabin Tech Talks - Doing More with Less: AI Tools and Business Systems"
 source: "https://www.innovatecharlotte.org/events/cabin-tech-talks---doing-more-with-less-ai-tools-and-business-systems"
 type: "event"

@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "Health Innovation Pitch Party"
 source: "https://www.innovatecharlotte.org/events/health-innovation-pitch-party"
 type: "event"

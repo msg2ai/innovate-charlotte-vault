@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "NC IDEA Fall 2026 Grants Info Session"
 source: "https://www.innovatecharlotte.org/events/nc-idea-fall-2026-grants-info-session"
 type: "event"

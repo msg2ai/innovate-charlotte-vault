@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "PitchBreakfast Presents: The Investor-Ready Pitch"
 source: "https://www.innovatecharlotte.org/events/pitchbreakfast-pitch-workshop"
 type: "event"

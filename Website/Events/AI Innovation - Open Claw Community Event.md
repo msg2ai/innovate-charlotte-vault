@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "AI Innovation - Open Claw Community Event"
 source: "https://www.innovatecharlotte.org/events/ai-innovation---open-claw-community-event"
 type: "event"

@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "Founder Jam Lunch Panel: Strategies for Early-Stage Growth"
 source: "https://www.innovatecharlotte.org/events/founder-jam-lunch-panel-strategies-for-early-stage-growth"
 type: "event"

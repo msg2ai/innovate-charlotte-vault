@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "ThinkAI Symposium"
 source: "https://www.innovatecharlotte.org/events/thinkai-symposium"
 type: "event"

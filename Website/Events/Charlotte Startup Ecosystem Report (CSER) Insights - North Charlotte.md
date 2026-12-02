@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "Charlotte Startup Ecosystem Report (CSER) Insights - North Charlotte"
 source: "https://www.innovatecharlotte.org/events/charlotte-startup-ecosystem-report-cser-insights---north-charlotte"
 type: "event"

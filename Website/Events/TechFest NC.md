@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "TechFest NC"
 source: "https://www.innovatecharlotte.org/events/techfest-nc"
 type: "event"

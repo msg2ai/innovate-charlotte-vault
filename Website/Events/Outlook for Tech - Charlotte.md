@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "Outlook for Tech - Charlotte"
 source: "https://www.innovatecharlotte.org/events/outlook-for-tech---charlotte"
 type: "event"

@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "Health Innovation Day 2026"
 source: "https://www.innovatecharlotte.org/events/health-innovation-day-2026"
 type: "event"

@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "CLT Strategic Expansion: The How, Why and When"
 source: "https://www.innovatecharlotte.org/events/clt-strategic-expansion-the-how-why-and-when"
 type: "event"

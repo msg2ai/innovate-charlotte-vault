@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "NC TECH’s Women in Tech Forum"
 source: "https://www.innovatecharlotte.org/events/nc-techs-women-in-tech-forum"
 type: "event"

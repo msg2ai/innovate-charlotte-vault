@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "Strategies for Early-Stage Growth"
 source: "https://www.innovatecharlotte.org/events/strategies-for-early-stage-growth"
 type: "event"

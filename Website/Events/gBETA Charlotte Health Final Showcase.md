@@ -1,4 +1,5 @@
 ---
+bizplug: false
 title: "gBETA Charlotte Health Final Showcase"
 source: "https://www.innovatecharlotte.org/events/gbeta-charlotte-health-final-showcase"
 type: "event"
